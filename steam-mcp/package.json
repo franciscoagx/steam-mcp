@@ -1,0 +1,24 @@
+{
+  "name": "steam-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A small MCP server for resolving Steam identities and fetching profile data from the Steam Web API.",
+  "bin": {
+    "steam-mcp": "./scripts/steam-mcp.js"
+  },
+  "scripts": {
+    "start": "node ./scripts/steam-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "steam",
+    "steam-mcp"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

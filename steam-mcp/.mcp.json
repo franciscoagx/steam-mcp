@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "steam-mcp": {
+      "command": "node",
+      "args": [
+        "./scripts/steam-mcp.js"
+      ],
+      "env": {
+        "STEAM_API_KEY": "your_steam_api_key"
+      }
+    }
+  }
+}
